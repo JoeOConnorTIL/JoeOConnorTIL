@@ -1,22 +1,22 @@
 # 👋 Hi, I'm Joe
 
-I am a Data Consultant at **The Information Lab**. Having completed several placements focused on data analysis and visualisation, I am now transitioning into the earlier stages of the data process by shifting my focus to **Data Engineering**, where I am learning to build pipelines and work with cloud data warehouses.
+I am a Data Consultant at **The Information Lab** with a growing focus on **Data Engineering**. After several placements in data analysis and visualisation, I am now applying my experience to building robust data pipelines, cloud workflows, and automated data ingestion.
 
-Before transitioning into tech, I spent nine years as an officer in the Metropolitan Police, including five years in the Territorial Support Group. That background gave me a solid foundation in communication, handling pressure, and practical problem-solving, which heavily shapes how I approach technical challenges today.
+My background includes nine years as an officer in the Metropolitan Police, including five years in the Territorial Support Group. That experience shaped my approach to teamwork, communication, pressure handling, and problem solving.
 
-## 🛠️ Toolkit
+## Core Skills
 
 <div align="center">
   <img src="https://img.shields.io/badge/snowflake-28A0E5?style=for-the-badge&logo=snowflake&logoColor=white" />
   <img src="https://img.shields.io/badge/dbt-FF8200?style=for-the-badge&logo=dbt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Alteryx-00A3CC?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tableau-0052CC?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/Tableau-0052CC?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
 </div>
 <br/>
 
-## 🎓 Certifications
+## Certifications
 
 <div align="center">
   <a href="https://www.credly.com/badges/84f0d43e-06e8-42ab-9b82-1e3e3d0a6045/public_url">
@@ -34,23 +34,24 @@ Before transitioning into tech, I spent nine years as an officer in the Metropol
 </div>
 <br/>
 
-## 📚 Current Focus
+## Current Focus
 
-I am currently focusing on a data engineering course to prepare for my next placement. I am learning about:
+Following my first three data analytics placements, focused on analytics and visualisation - I completed a data engineering extension course at The Infomation Lab, to add to my skills:
 
-- Building automated data pipelines and ETL workflows.
-- Cloud data warehousing methodologies.
-- Using Python for data manipulation and automation.
+- Designing and automating ETL/ELT pipelines.
+- Building data ingestion workflows using Python to extract data from APIs and uploading files to s3.
+- Orchestrating data pipelines using Docker/Kestra.
+- Connecting s3 to a data warehouse such as snowflake and automating secure ingestion.
+- Designing and building data models considering performance, cost and security principles.
+- Data Architecture and Governance.
+- Transformation best practices with dbt.
 
-## 📂 Featured Projects
+I am continuing my journey into this space through engaging on client placements in a data engineering capacity.
 
-### 🛠️ Data Engineering & SQL
+## Featured Projects
 
-- [🏅 SQL Olympics](https://github.com/JoeOConnorTIL/SQL-Olympics) – Reshaped Olympic data into a star schema to practice database design and querying.
-- [🕵️‍♂️ SQL Murder Mystery](https://github.com/JoeOConnorTIL/SQL_murder_mystery) – An interactive walkthrough using SQL functions and joins to solve a database puzzle.
-- **Preppin' Data Challenges** – A repository where I solve continuous ETL and data prep challenges using pure SQL.
-
-I will be adding new data engineering and pipeline projects here as I progress through my training.
+- [Bikepoint API Pipeline](https://github.com/JoeOConnorTIL/Bikepoint-ELT) – Developed a Python pipeline that calls the Bikepoint API, cleans and transforms data, and uploads output to AWS S3 for downstream analysis.
+- [Amplitude Data Ingestion](https://github.com/JoeOConnorTIL/Amplitude-Project) – Built an automated workflow to retrieve analytics from Amplitude, process event data with Python, and stage the results in S3 buckets for reporting.
 
 ---
 
