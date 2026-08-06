@@ -19,10 +19,10 @@ Before transitioning into tech, I spent nine years as an officer in the Metropol
 ## 🎓 Certifications
 
 <div align="center">
-  <a href="https://www.credly.com/badges/f85c0f79-943c-40d2-aeaf-7748b1ff873e/embedded">
+  <a href="https://www.credly.com/badges/84f0d43e-06e8-42ab-9b82-1e3e3d0a6045/public_url">
     <img src="https://images.credly.com/size/340x340/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png" width="15%">
   </a>
-  <a href="https://www.credly.com/badges/ae1ce0b7-5f24-430f-8ff4-ab88f00f5897/embedded">
+  <a href="https://www.credly.com/badges/7b10977c-fdcc-4c16-ae0e-2724919c4088/public_url">
     <img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width="15%">
   </a>
   <a href="https://learn.microsoft.com/en-us/users/roshkhan-1500/credentials/certification/data-analyst-associate?wt.mc_id=certnurture_eml1_email_wwl&source=docs&tab=credentials-tab">
