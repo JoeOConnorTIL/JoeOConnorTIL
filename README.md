@@ -19,17 +19,17 @@ My background includes nine years as an officer in the Metropolitan Police, incl
 ## Certifications
 
 <div align="center">
-  <a href="https://www.credly.com/badges/f85c0f79-943c-40d2-aeaf-7748b1ff873e/embedded">
-    <img src="https://images.credly.com/size/340x340/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png" width="15%" />
+  <a href="https://www.credly.com/badges/84f0d43e-06e8-42ab-9b82-1e3e3d0a6045/public_url">
+    <img src="https://images.credly.com/size/340x340/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png" width="15%">
   </a>
-  <a href="https://www.credly.com/badges/ae1ce0b7-5f24-430f-8ff4-ab88f00f5897/embedded">
-    <img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width="15%" />
+  <a href="https://www.credly.com/badges/7b10977c-fdcc-4c16-ae0e-2724919c4088/public_url">
+    <img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width="15%">
   </a>
-  <a href="https://learn.microsoft.com/en-us/users/roshkhan-1500/credentials/certification/data-analyst-associate?wt.mc_id=certnurture_eml1_email_wwl&source=docs&tab=credentials-tab">
-    <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" width="15%" />
+  <a href="https://learn.microsoft.com/en-us/users/joeoconnor-8716/credentials/certification/data-analyst-associate?tab=credentials-tab">
+    <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" width="15%">
   </a>
-  <a href="https://credentials.getdbt.com/f11588a1-8237-49f3-b6a4-17db2be67e93#acc.AkHQVzLp">
-    <img src="https://templates.images.credential.net/16377649693790199922879811460604.png" width="15%" />
+  <a href="https://credentials.getdbt.com/149074fb-58fc-43f4-9d26-ec2ad4a65c79#acc.zumOneoq">
+    <img src="https://templates.images.credential.net/16377649693790199922879811460604.png" width="15%">
   </a>
 </div>
 <br/>
