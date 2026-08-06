@@ -25,7 +25,7 @@ Before transitioning into tech, I spent nine years as an officer in the Metropol
   <a href="https://www.credly.com/badges/7b10977c-fdcc-4c16-ae0e-2724919c4088/public_url">
     <img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width="15%">
   </a>
-  <a href="https://learn.microsoft.com/api/credentials/share/en-us/JoeOConnor-8716/BFACCE5C469A0311?sharingId=FBC75BE44FB78675">
+  <a href="https://learn.microsoft.com/en-us/users/joeoconnor-8716/credentials/certification/data-analyst-associate?tab=credentials-tab">
     <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" width="15%">
   </a>
   <a href="https://credentials.getdbt.com/149074fb-58fc-43f4-9d26-ec2ad4a65c79#acc.zumOneoq">
