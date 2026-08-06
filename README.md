@@ -28,7 +28,7 @@ Before transitioning into tech, I spent nine years as an officer in the Metropol
   <a href="https://learn.microsoft.com/en-us/users/roshkhan-1500/credentials/certification/data-analyst-associate?wt.mc_id=certnurture_eml1_email_wwl&source=docs&tab=credentials-tab">
     <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" width="15%">
   </a>
-  <a href="https://credentials.getdbt.com/f11588a1-8237-49f3-b6a4-17db2be67e93#acc.AkHQVzLp">
+  <a href="https://credentials.getdbt.com/149074fb-58fc-43f4-9d26-ec2ad4a65c79#acc.zumOneoq">
     <img src="https://templates.images.credential.net/16377649693790199922879811460604.png" width="15%">
   </a>
 </div>
