@@ -31,6 +31,10 @@ My background includes nine years as an officer in the Metropolitan Police, incl
   <a href="https://credentials.getdbt.com/149074fb-58fc-43f4-9d26-ec2ad4a65c79#acc.zumOneoq">
     <img src="https://templates.images.credential.net/16377649693790199922879811460604.png" width="15%">
   </a>
+    </a>
+  <a href="https://credentials.getdbt.com/embed/28c88669-af58-4547-a248-a278b69ee0ce">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/191872905" width="15%">
+  </a>
 </div>
 <br/>
 
